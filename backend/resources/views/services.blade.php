@@ -333,6 +333,35 @@
                         <p>We focus on ROI, not just technology—measurable results that drive growth</p>
                     </div>
                 </div>
+
+                <div class="feature-card-horizontal" data-aos="fade-up" data-aos-delay="400">
+                    <div class="icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="5" cy="12" r="2"></circle>
+                            <circle cx="12" cy="12" r="2"></circle>
+                            <circle cx="19" cy="12" r="2"></circle>
+                            <line x1="7" y1="12" x2="10" y2="12"></line>
+                            <line x1="14" y1="12" x2="17" y2="12"></line>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4>End-to-End AI Development</h4>
+                        <p>From idea to deployment—we handle everything including data, models, APIs, and scaling.</p>
+                    </div>
+                </div>
+
+                <div class="feature-card-horizontal" data-aos="fade-up" data-aos-delay="400">
+                    <div class="icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="9"></circle>
+                            <polyline points="12 7 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4>Real-Time Processing</h4>
+                        <p>Process and analyze data instantly with real-time AI systems for faster decision-making.</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>

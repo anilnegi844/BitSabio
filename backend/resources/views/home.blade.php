@@ -523,7 +523,7 @@
     <section id="work" class="py-5 my-5">
         <div class="container">
             <div class="section-header" data-aos="fade-up">
-                <h2 class="section-title gradient-text">Success Stories</h2>
+                <h2 class="section-title gradient-text">Case Study</h2>
                 <p class="section-subtitle">Real results from real projects. See how we've helped businesses achieve their goals.</p>
             </div>
 
@@ -847,10 +847,10 @@
         </div>
     </div>
 </div>  
-<script>
-document.getElementById("homeForm").addEventListener("submit", function () {
-    document.getElementById("homeBtnText").innerText = "Sending...";
-    document.getElementById("homeBtnLoader").classList.remove("d-none");
-});
-</script>
+        <script>
+        document.getElementById("homeForm").addEventListener("submit", function () {
+            document.getElementById("homeBtnText").innerText = "Sending...";
+            document.getElementById("homeBtnLoader").classList.remove("d-none");
+        });
+        </script>
 @endsection

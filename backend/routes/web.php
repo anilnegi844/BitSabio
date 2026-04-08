@@ -24,6 +24,8 @@ Route::get('/blogs', function () {
     return view('blogs');
 });
 
+// Route::view('/blogs','blogs');
+
 Route::get('/contact', function () {
     return view('contact');
 });

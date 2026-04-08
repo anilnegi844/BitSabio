@@ -6,9 +6,9 @@
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-lg-10 text-center">
-                    <h1 data-aos="fade-up">Turning Your Ideas into Intelligent, AI-Powered Web Experiences</h1>
+                    <h1 data-aos="fade-up">Enterprise-Grade RAG & LLM Solutions for Intelligent Automation</h1>
                     <p data-aos="fade-up" data-aos-delay="100">
-                        Transform your business with production-ready AI solutions that deliver measurable results
+                        Design and deploy AI systems that integrate vector search, real-time data retrieval, and large language models to deliver precise, scalable, and context-aware outputs across your applications.
                     </p>
                     <a href="{{url('/contact')}}" class="btn btn-gradient btn-lg" data-aos="fade-up" data-aos-delay="200">
                         Book Free Consultation
@@ -108,55 +108,83 @@
         </div>
     </div>
 </section>
-
+    @php
+    $tech = [
+    [
+        'title' => 'LangChain',
+        'desc' => 'Framework for building RAG pipelines, managing prompts, and orchestrating LLM-powered workflows.',
+        'image' => 'adobe.svg',
+        'delay' => 300
+    ],
+    [
+        'title' => 'TensorFlow & PyTorch',
+        'desc' => 'Deep learning frameworks used for training, fine-tuning, and deploying advanced AI and language models.',
+        'image' => 'tensorflow (1).svg',
+        'delay' => 300
+    ],
+    [
+        'title' => 'LlamaIndex',
+        'desc' => 'Data framework for connecting, indexing, and retrieving information from structured and unstructured data sources.',
+        'image' => 'solidjs.svg',
+        'delay' => 300
+    ],
+    [
+        'title' => 'OpenAI & LLM APIs',
+        'desc' => 'Powerful language models for generating intelligent, context-aware responses in real-time applications.',
+        'image' => 'zapier (1).svg',
+        'delay' => 300
+    ],
+]
+    @endphp
     @php
 $services = [
+    
     [
-        'title' => 'AI Chatbots',
-        'desc' => '24/7 intelligent customer support that understands context and provides accurate responses.',
-        'icon' => 'bi-robot',
+        'title' => 'RAG-Based AI Systems',
+        'desc' => 'Build intelligent AI systems that combine real-time data retrieval with large language models to generate accurate, context-aware responses.',
+        'icon' => 'bi-database',
         'delay' => 300
     ],
     [
-        'title' => 'AI Content Generation',
-        'desc' => 'reate high-quality blogs, product descriptions, and marketing content instantly using advanced generative AI models.',
-        'icon' => 'bi-chat-square-text',
+        'title' => 'Custom LLM Development',
+        'desc' => 'Design and fine-tune large language models tailored to your business needs for smarter automation and decision-making.',
+        'icon' => 'bi-cpu',
         'delay' => 300
     ],
     [
-        'title' => 'Data Analytics',
-        'desc' => 'Transform raw data into actionable insights with AI-powered analytics and reporting.',
-        'icon' => 'bi-bar-chart',
+        'title' => 'Semantic Search Systems',
+        'desc' => 'Implement vector-based search solutions that retrieve highly relevant information using embeddings and advanced retrieval techniques.',
+        'icon' => 'bi-search',
         'delay' => 300
     ],
     [
-        'title' => 'Process Automation',
-        'desc' => 'Automate repetitive tasks and workflows to save time and reduce operational costs.',
-        'icon' => 'bi-diagram-3',
+        'title' => 'AI Knowledge Base',
+        'desc' => 'Convert your documents, databases, and internal resources into intelligent knowledge systems accessible through natural language queries.',
+        'icon' => 'bi-journal-text',
         'delay' => 300
     ],
     [
-        'title' => 'AI Process Automation ',
-        'desc' => 'Build intelligent systems that understand, interpret, and respond to human language in real time.',
+        'title' => 'Prompt Engineering',
+        'desc' => 'Optimize prompts and model interactions to improve response accuracy, consistency, and overall AI performance.',
+        'icon' => 'bi-lightbulb',
+        'delay' => 300
+    ],
+    [
+        'title' => 'LLM-Powered Automation',
+        'desc' => 'Automate complex workflows using AI-driven decision-making powered by large language models.',
         'icon' => 'bi-gear',
         'delay' => 300
     ],
     [
-        'title' => 'AI Recommendations',
-        'desc' => 'Deliver personalized recommendations to users based on behavior, preferences, and real-time data insights.',
-        'icon' => 'bi-stars',
+        'title' => 'Vector Database Integration',
+        'desc' => 'Integrate vector databases to enable efficient storage, retrieval, and similarity search across large datasets.',
+        'icon' => 'bi-server',
         'delay' => 300
     ],
-       [
-        'title' => 'Computer Vision',
-        'desc' => 'Analyze images and videos using AI for object detection, facial recognition, and visual data processing.',
-        'icon' => 'bi-camera',
-        'delay' => 300
-    ],
-       [
-        'title' => 'Natural Language Processing ',
-        'desc' => 'Build intelligent systems that understand, interpret, and respond to human language in real time.',
-        'icon' => 'bi-graph-up',
+    [
+        'title' => 'Conversational AI Assistants',
+        'desc' => 'Build advanced AI assistants that understand context and provide intelligent, human-like interactions using RAG and LLM.',
+        'icon' => 'bi-chat-dots',
         'delay' => 300
     ],
 ];
@@ -167,15 +195,15 @@ $services = [
         <div class="section-header" data-aos="fade-up">
             <div class="section-badge">
                 <i class="bi bi-robot"></i>
-                <span>AI-Powered</span>
+                <span>RAG & LLM Powered</span>
             </div>
 
             <h2 class="section-title gradient-text">
-                Transformative AI Solutions for Modern Businesses
+                Intelligent RAG & LLM Solutions for Data-Driven Businesses
             </h2>
 
             <p class="section-subtitle">
-                Build intelligent systems that automate workflows and elevate user experiences
+                Build AI systems that combine real-time data retrieval with advanced language models to deliver accurate, context-aware, and reliable insights at scale.
             </p>
         </div>
 
@@ -208,7 +236,7 @@ $services = [
 
         <div class="text-center" data-aos="fade-up">
             <a href="#contact" class="btn btn-gradient">
-                Explore AI Solutions
+                Explore RAG & LLM Solutions
             </a>
         </div>
 
@@ -218,8 +246,8 @@ $services = [
     <section id="process" class="py-5 my-5" style="background: var(--bg-overlay);">
         <div class="container">
             <div class="section-header" data-aos="fade-up">
-                <h2 class="section-title gradient-text">How We Work</h2>
-                <p class="section-subtitle">A proven process that delivers results, from concept to launch and beyond</p>
+                <h2 class="section-title gradient-text">Our RAG & LLM Development Process</h2>
+                <p class="section-subtitle">A structured approach to building intelligent AI systems that combine real-time data retrieval with powerful language models for accurate and scalable solutions.</p>
             </div>
 
             <div class="row g-4">
@@ -229,8 +257,8 @@ $services = [
                         <div class="process-icon">
                             <i class="bi bi-lightbulb"></i>
                         </div>
-                        <h4 class="process-title">Discovery & Strategy</h4>
-                        <p class="process-description">We analyze your goals, target audience, and market to create a data-driven strategy.</p>
+                        <h4 class="process-title">Discovery & Use Case Analysis</h4>
+                        <p class="process-description">We identify your business needs, data sources, and AI use cases to design a tailored RAG architecture.</p>
                     </div>
                 </div>
 
@@ -240,8 +268,8 @@ $services = [
                         <div class="process-icon">
                             <i class="bi bi-pencil"></i>
                         </div>
-                        <h4 class="process-title">Design & Prototype</h4>
-                        <p class="process-description">Beautiful, user-centered designs that align with your brand and convert visitors.</p>
+                        <h4 class="process-title">Data Processing & Embedding</h4>
+                        <p class="process-description">We collect, clean, and convert your data into vector embeddings, enabling efficient semantic search and retrieval.</p>
                     </div>
                 </div>
 
@@ -251,8 +279,8 @@ $services = [
                         <div class="process-icon">
                             <i class="bi bi-code-square"></i>
                         </div>
-                        <h4 class="process-title">Development & Testing</h4>
-                        <p class="process-description">Clean, scalable code built with best practices, rigorously tested for quality.</p>
+                        <h4 class="process-title">Retrieval & LLM Integration</h4>
+                        <p class="process-description">We integrate vector databases with large language models to fetch relevant information and generate context-aware responses.</p>
                     </div>
                 </div>
 
@@ -262,12 +290,72 @@ $services = [
                         <div class="process-icon">
                             <i class="bi bi-rocket-takeoff"></i>
                         </div>
-                        <h4 class="process-title">Launch & Optimization</h4>
-                        <p class="process-description">Smooth deployment with ongoing support, monitoring, and continuous improvements.</p>
+                        <h4 class="process-title">Deployment & Continuous Optimization</h4>
+                        <p class="process-description">We deploy scalable AI systems, monitor performance, and continuously improve accuracy and efficiency.</p>
                     </div>
                 </div>
+            </div>  
+        </div>
+    </section>
+
+   <!-- Final CTA -->
+    <section class="py-5">
+        <div class="container">
+            <div class="cta-banner" data-aos="fade-up">
+                <h2>Ready to Build Intelligent RAG & LLM Solutions for Your Business?</h2>
+                <p>Transform your data into powerful AI systems using Retrieval-Augmented Generation and large language models—delivering accurate, context-aware insights and scalable automation across your workflows.</p>
+                <a href="{{url('/contact')}}" class="btn btn-lg">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                   Talk to a RAG & LLM Expert 
+                </a>
             </div>
         </div>
     </section>
+
+    <section id="solutions" class="py-5 gradient-bg position-relative">
+    <div class="container">
+
+        <div class="section-header" data-aos="fade-up">
+            <div class="section-badge">
+                <i class="bi bi-robot"></i>
+                <span>RAG & LLM Technology Stack</span>
+            </div>
+
+            <h2 class="section-title gradient-text">
+              Powering RAG & LLM Systems with Advanced AI Infrastructure    
+            </h2>
+        </div>
+
+        <div class="row g-4 mb-4">
+
+            @foreach($tech as $technology)
+                <div class="col-md-6 col-lg-3"
+                     data-aos="zoom-in"
+                     data-aos-delay="{{ $technology['delay'] }}">
+
+                    <div class="glass-card p-4 h-100">
+
+                    <div class="service-icon icon-clean mb-3">
+                        <img src="{{ asset('images/icons/' . $technology['image']) }}" alt="" width="40">
+                    </div>
+
+                        <h4 class="fw-bold mb-3">
+                            {{ $technology['title'] }}
+                        </h4>
+
+                        <p class="text-secondary small">
+                            {{ $technology['desc'] }}
+                        </p>
+
+                    </div>
+                </div>
+            @endforeach
+
+        </div>
+
+    </div>
+</section>
     
 @endsection

@@ -6,9 +6,9 @@
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-lg-10 text-center">
-                    <h1 data-aos="fade-up">Turning Your Ideas into Intelligent, AI-Powered Web Experiences</h1>
+                    <h1 data-aos="fade-up">Advanced Data Science & Analytics for Modern Businesses</h1>
                     <p data-aos="fade-up" data-aos-delay="100">
-                        Transform your business with production-ready AI solutions that deliver measurable results
+                        Leverage advanced analytics, machine learning, and data-driven strategies to uncover patterns, predict trends, and make smarter business decisions.
                     </p>
                     <a href="{{url('/contact')}}" class="btn btn-gradient btn-lg" data-aos="fade-up" data-aos-delay="200">
                         Book Free Consultation
@@ -108,55 +108,83 @@
         </div>
     </div>
 </section>
-
+    @php
+    $tech = [
+    [
+        'title' => 'Python',
+        'desc' => 'Core programming language for data analysis, machine learning, and building scalable data pipelines.',
+        'image' => 'adobe.svg',
+        'delay' => 300
+    ],
+    [
+        'title' => 'TensorFlow & PyTorch',
+        'desc' => 'Leading frameworks for developing, training, and deploying machine learning and deep learning models.',
+        'image' => 'tensorflow (1).svg',
+        'delay' => 300
+    ],
+    [
+        'title' => 'Pandas & NumPy',
+        'desc' => 'Powerful libraries for data manipulation, processing, and numerical computing in analytics workflows.',
+        'image' => 'adobe.svg',
+        'delay' => 300
+    ],
+    [
+        'title' => 'Power BI / Tableau',
+        'desc' => 'Advanced visualization tools for creating interactive dashboards and transforming data into insights.',
+        'image' => 'adobe.svg',
+        'delay' => 300
+    ],
+]
+    
+    @endphp
     @php
 $services = [
     [
-        'title' => 'AI Chatbots',
-        'desc' => '24/7 intelligent customer support that understands context and provides accurate responses.',
-        'icon' => 'bi-robot',
-        'delay' => 300
-    ],
-    [
-        'title' => 'AI Content Generation',
-        'desc' => 'reate high-quality blogs, product descriptions, and marketing content instantly using advanced generative AI models.',
-        'icon' => 'bi-chat-square-text',
-        'delay' => 300
-    ],
-    [
-        'title' => 'Data Analytics',
-        'desc' => 'Transform raw data into actionable insights with AI-powered analytics and reporting.',
+        'title' => 'Data Analysis',
+        'desc' => 'Analyze complex datasets to uncover patterns, trends, and meaningful insights for better decision-making.',
         'icon' => 'bi-bar-chart',
         'delay' => 300
     ],
     [
-        'title' => 'Process Automation',
-        'desc' => 'Automate repetitive tasks and workflows to save time and reduce operational costs.',
+        'title' => 'Predictive Analytics',
+        'desc' => 'Use machine learning models to forecast trends, behaviors, and future outcomes based on historical data.',
+        'icon' => 'bi-graph-up-arrow',
+        'delay' => 300
+    ],
+    [
+        'title' => 'Data Visualization',
+        'desc' => 'Transform data into interactive dashboards and visual reports for clear and actionable insights.',
+        'icon' => 'bi-pie-chart',
+        'delay' => 300
+    ],
+    [
+        'title' => 'Business Intelligence',
+        'desc' => 'Build BI solutions that help organizations monitor performance and make data-driven decisions.',
+        'icon' => 'bi-speedometer2',
+        'delay' => 300
+    ],
+    [
+        'title' => 'Data Engineering',
+        'desc' => 'Design and manage data pipelines to collect, process, and store large-scale structured and unstructured data.',
         'icon' => 'bi-diagram-3',
         'delay' => 300
     ],
     [
-        'title' => 'AI Process Automation ',
-        'desc' => 'Build intelligent systems that understand, interpret, and respond to human language in real time.',
-        'icon' => 'bi-gear',
+        'title' => 'Machine Learning Models',
+        'desc' => 'Develop and deploy ML models to automate analysis and improve accuracy in decision-making.',
+        'icon' => 'bi-cpu',
         'delay' => 300
     ],
     [
-        'title' => 'AI Recommendations',
-        'desc' => 'Deliver personalized recommendations to users based on behavior, preferences, and real-time data insights.',
-        'icon' => 'bi-stars',
+        'title' => 'Real-Time Analytics',
+        'desc' => 'Process and analyze streaming data to gain instant insights and respond to events in real time.',
+        'icon' => 'bi-lightning',
         'delay' => 300
     ],
-       [
-        'title' => 'Computer Vision',
-        'desc' => 'Analyze images and videos using AI for object detection, facial recognition, and visual data processing.',
-        'icon' => 'bi-camera',
-        'delay' => 300
-    ],
-       [
-        'title' => 'Natural Language Processing ',
-        'desc' => 'Build intelligent systems that understand, interpret, and respond to human language in real time.',
-        'icon' => 'bi-graph-up',
+    [
+        'title' => 'Data-Driven Decision Systems',
+        'desc' => 'Implement systems that leverage data insights to optimize business strategies and operations.',
+        'icon' => 'bi-gear',
         'delay' => 300
     ],
 ];
@@ -167,15 +195,15 @@ $services = [
         <div class="section-header" data-aos="fade-up">
             <div class="section-badge">
                 <i class="bi bi-robot"></i>
-                <span>AI-Powered</span>
+                <span>Data-Driven Solutions</span>
             </div>
 
             <h2 class="section-title gradient-text">
-                Transformative AI Solutions for Modern Businesses
+                 Data Science & Analytics That Drive Business Growth
             </h2>
 
             <p class="section-subtitle">
-                Build intelligent systems that automate workflows and elevate user experiences
+               Unlock the power of your data with intelligent analytics, forecasting models, and insights that fuel strategic decision-making.
             </p>
         </div>
 
@@ -208,7 +236,7 @@ $services = [
 
         <div class="text-center" data-aos="fade-up">
             <a href="#contact" class="btn btn-gradient">
-                Explore AI Solutions
+                Explore Data Science Solutions
             </a>
         </div>
 
@@ -218,8 +246,8 @@ $services = [
     <section id="process" class="py-5 my-5" style="background: var(--bg-overlay);">
         <div class="container">
             <div class="section-header" data-aos="fade-up">
-                <h2 class="section-title gradient-text">How We Work</h2>
-                <p class="section-subtitle">A proven process that delivers results, from concept to launch and beyond</p>
+                <h2 class="section-title gradient-text">Our Data Science & Analytics Process</h2>
+                <p class="section-subtitle">A structured, data-driven approach to collect, analyze, and transform data into actionable insights that drive smarter business decisions.</p>
             </div>
 
             <div class="row g-4">
@@ -229,8 +257,8 @@ $services = [
                         <div class="process-icon">
                             <i class="bi bi-lightbulb"></i>
                         </div>
-                        <h4 class="process-title">Discovery & Strategy</h4>
-                        <p class="process-description">We analyze your goals, target audience, and market to create a data-driven strategy.</p>
+                        <h4 class="process-title">Data Collection</h4>
+                        <p class="process-description">We analyze your data sources, business goals, and key metrics to define a clear analytics strategy.</p>
                     </div>
                 </div>
 
@@ -240,8 +268,8 @@ $services = [
                         <div class="process-icon">
                             <i class="bi bi-pencil"></i>
                         </div>
-                        <h4 class="process-title">Design & Prototype</h4>
-                        <p class="process-description">Beautiful, user-centered designs that align with your brand and convert visitors.</p>
+                        <h4 class="process-title">Data Preparation & Processing</h4>
+                        <p class="process-description">We clean, organize, and transform raw data into structured formats suitable for analysis and modeling.</p>
                     </div>
                 </div>
 
@@ -251,8 +279,8 @@ $services = [
                         <div class="process-icon">
                             <i class="bi bi-code-square"></i>
                         </div>
-                        <h4 class="process-title">Development & Testing</h4>
-                        <p class="process-description">Clean, scalable code built with best practices, rigorously tested for quality.</p>
+                        <h4 class="process-title">Analysis & Modeling</h4>
+                        <p class="process-description">We apply statistical analysis and machine learning models to uncover patterns, trends, and predictive insights.</p>
                     </div>
                 </div>
 
@@ -262,12 +290,72 @@ $services = [
                         <div class="process-icon">
                             <i class="bi bi-rocket-takeoff"></i>
                         </div>
-                        <h4 class="process-title">Launch & Optimization</h4>
-                        <p class="process-description">Smooth deployment with ongoing support, monitoring, and continuous improvements.</p>
+                        <h4 class="process-title">Visualization & Optimization</h4>
+                        <p class="process-description">We present insights through dashboards and reports, enabling continuous monitoring and data-driven improvements.</p>
                     </div>
                 </div>
+            </div>  
+        </div>
+    </section>
+
+   <!-- Final CTA -->
+    <section class="py-5">
+        <div class="container">
+            <div class="cta-banner" data-aos="fade-up">
+                <h2>Build Data-Driven Systems That Power Business Outcomes</h2>
+                <p>From data pipelines to predictive models and interactive dashboards, we design scalable analytics solutions that convert raw data into actionable intelligence.</p>
+                <a href="{{url('/contact')}}" class="btn btn-lg">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                   Build Your Data Solution
+                </a>
             </div>
         </div>
     </section>
+
+    <section id="solutions" class="py-5 gradient-bg position-relative">
+    <div class="container">
+
+        <div class="section-header" data-aos="fade-up">
+            <div class="section-badge">
+                <i class="bi bi-robot"></i>
+                <span>DATA SCIENCE TECHNOLOGY STACK</span>
+            </div>
+
+            <h2 class="section-title gradient-text">
+                Powering Data Science & Analytics with Modern Data Infrastructure
+            </h2>
+        </div>
+
+        <div class="row g-4 mb-4">
+
+            @foreach($tech as $technology)
+                <div class="col-md-6 col-lg-3"
+                     data-aos="zoom-in"
+                     data-aos-delay="{{ $technology['delay'] }}">
+
+                    <div class="glass-card p-4 h-100">
+
+                    <div class="service-icon icon-clean mb-3">
+                        <img src="{{ asset('images/icons/' . $technology['image']) }}" alt="" width="40">
+                    </div>
+
+                        <h4 class="fw-bold mb-3">
+                            {{ $technology['title'] }}
+                        </h4>
+
+                        <p class="text-secondary small">
+                            {{ $technology['desc'] }}
+                        </p>
+
+                    </div>
+                </div>
+            @endforeach
+
+        </div>
+
+    </div>
+</section>
     
 @endsection

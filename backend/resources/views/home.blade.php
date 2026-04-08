@@ -14,12 +14,14 @@
                                 <i class="bi bi-stars" style="color: var(--gradient-blue);"></i>
                                 <span>AI-Powered Digital Solutions</span>
                             </div>
-                            
+
                             <!-- Title -->
                             <h1 class="hero-title gradient-text" data-aos="fade-up">
-                                Transform Your Business<br>With AI-First Solutions
+                                Transform Your Business<br>With AI-First Solutionsssss
                             </h1>
-                            
+
+
+
                             <!-- Subtitle -->
                             <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">
                                 We build intelligent web apps, AI-powered tools, and digital experiences that drive growth and deliver measurable results.
@@ -36,7 +38,7 @@
                                     Data-Driven Decision Systems
                                 </li>
                             </ul>
-                            
+
                             <!-- CTA Buttons -->
                             <div class="d-flex flex-column flex-sm-row gap-3 mb-5 mt-5" data-aos="fade-up" data-aos-delay="200">
                                 <a href="#contact" class="btn btn-gradient">
@@ -45,7 +47,7 @@
                                 </a>
                                 <a href="#work" class="btn btn-glass">View Our Work</a>
                             </div>
-                            
+
                         </div>
                         <div class="col-lg-5">
                             <div class="slide-img-1">
@@ -62,14 +64,14 @@
                                 <i class="bi bi-stars" style="color: var(--gradient-blue);"></i>
                                 <span>AI / ML & Data Science</span>
                             </div>
-                            
+
                             <!-- Title -->
                             <h1 class="hero-title gradient-text" data-aos="fade-up">
                                 Turn Data Into
                                 <br>
                                 Intelligent Decisions
                             </h1>
-                            
+
                             <!-- Subtitle -->
                             <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">
                                From predictive analytics to machine learning models, we help businesses unlock insights, automate decisions, and scale with confidence.
@@ -86,7 +88,7 @@
                                     Business Intelligence
                                 </li>
                             </ul>
-                            
+
                             <!-- CTA Buttons -->
                             <div class="d-flex flex-column flex-sm-row gap-3 mb-5 mt-5" data-aos="fade-up" data-aos-delay="200">
                                 <a href="#contact" class="btn btn-gradient">
@@ -95,7 +97,7 @@
                                 </a>
                                 <a href="#work" class="btn btn-glass">Explore AI Solutions</a>
                             </div>
-                            
+
                         </div>
                         <div class="col-lg-5">
                             <div class="slide-img-1">
@@ -112,14 +114,14 @@
                                 <i class="bi bi-stars" style="color: var(--gradient-blue);"></i>
                                 <span>Generative AI & RAG</span>
                             </div>
-                            
+
                             <!-- Title -->
                             <h1 class="hero-title gradient-text" data-aos="fade-up">
                                 Build Smart AI Systems
                                 <br>
                                 Powered by Your Own Data
                             </h1>
-                            
+
                             <!-- Subtitle -->
                             <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">
                                We develop RAG-based AI systems using LLMs that deliver accurate answers, reduce hallucinations, and understand your business data.
@@ -143,7 +145,7 @@
                                 </a>
                                 <a href="#work" class="btn btn-glass">See Case Studies</a>
                             </div>
-                            
+
                         </div>
                         <div class="col-lg-5">
                             <div class="slide-img-1">
@@ -153,9 +155,9 @@
                     </div>
                 </div>
             </div>
-            
+
         </div>
-        
+
     </section>
 
     <!-- ========== TRUST SIGNALS ========== -->
@@ -163,7 +165,7 @@
         <div class="container">
             <p class="text-center text-secondary mb-5">Powered by Modern Technologies</p>
             <div class="autoplay powered-by">
-               
+
                 <div class="powered-by-icon">
                     <img src="./images/icons/aws (1).svg" alt="">
                 </div>
@@ -396,7 +398,7 @@
         </div>
     </section>
 
-   
+
 
     <!-- ========== AI SOLUTIONS SECTION ========== -->
     <section id="solutions" class="py-5 gradient-bg position-relative">
@@ -538,7 +540,7 @@
                             <p class="case-study-client">Retail Tech Co.</p>
                             <h3 class="case-study-title">E-commerce Platform Redesign</h3>
                             <p class="text-secondary small mb-3">Complete redesign and optimization of an e-commerce platform, focusing on conversion rate and user experience.</p>
-                            
+
                             <div class="case-study-result">
                                 <span class="result-label">
                                     <i class="bi bi-graph-up"></i> Conversion Rate
@@ -583,7 +585,7 @@
                             <p class="case-study-client">SaaS Startup</p>
                             <h3 class="case-study-title">AI-Powered Analytics Dashboard</h3>
                             <p class="text-secondary small mb-3">Built an intelligent analytics dashboard with real-time data visualization and predictive insights.</p>
-                            
+
                             <div class="case-study-result">
                                 <span class="result-label">
                                     <i class="bi bi-graph-up"></i> Data Processing
@@ -628,7 +630,7 @@
                             <p class="case-study-client">FinTech Solutions</p>
                             <h3 class="case-study-title">Mobile-First Banking App</h3>
                             <p class="text-secondary small mb-3">Developed a secure, intuitive mobile banking application with biometric authentication and real-time transactions.</p>
-                            
+
                             <div class="case-study-result">
                                 <span class="result-label">
                                     <i class="bi bi-graph-up"></i> App Store Rating
@@ -708,13 +710,13 @@
         <div class="container">
             <div class="row align-items-baseline">
                 <div class="col-md-7">
-                    <div class="pb-5"> 
+                    <div class="pb-5">
                         <h3 class="education-title">Upgrade Your Skills with Industry-Ready IT Training</h3>
                         <p class="education-subtitle pb-4" >Explore practical, industry-aligned programs in AI, Machine Learning, Generative AI, RAG architecture, Data Science, Full Stack Development, and next-generation technologies.</p>
                         <a href="#contact" class="btn btn-gradient" tabindex="0">
                             Explore Training Programs
                             <i class="bi bi-arrow-right ms-2"></i>
-                        </a>  
+                        </a>
                     </div>
                 </div>
                 <div class="col-md-5">
@@ -764,7 +766,7 @@
                         <i class="bi bi-arrow-right ms-2"></i>
                     </a>
                     <a href="" class="btn btn-glass" data-bs-toggle="modal" data-bs-target="#sendmsg">Send Us a Message</a>
-                   
+
                 </div>
 
                 <div class="trust-indicators">
@@ -846,7 +848,7 @@
             </div>
         </div>
     </div>
-</div>  
+</div>
         <script>
         document.getElementById("homeForm").addEventListener("submit", function () {
             document.getElementById("homeBtnText").innerText = "Sending...";

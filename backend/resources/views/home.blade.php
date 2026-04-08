@@ -17,7 +17,7 @@
 
                             <!-- Title -->
                             <h1 class="hero-title gradient-text" data-aos="fade-up">
-                                Transform Your Business<br>With AI-First Solutionsssss
+                                Transform Your Business<br>With AI-First Solutions
                             </h1>
 
 
